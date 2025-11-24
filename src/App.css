@@ -1,0 +1,24 @@
+body {
+  font-family: sans-serif;
+}
+
+input, button {
+  font-size: 1.1rem;
+  padding: 0.4rem 1.1rem;
+  margin: 0.4rem;
+  border: 1px solid #9d28d3;
+  border-radius: 4px;
+}
+button {
+  background-color: #a0f8ac;
+  border-color: #009242;
+  cursor: pointer;
+}
+.deleteBtn {
+  background-color: #f8bebe;
+  border-color: #c41717;
+}
+.editBtn {
+  background-color: #bfd3ff;
+  border-color: #5a22c2;
+}
